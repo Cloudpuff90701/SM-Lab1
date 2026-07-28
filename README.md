@@ -1,2 +1,2 @@
-# SM-Lab1
+# SE-Lab1
 Lab1 Activity
